@@ -9,7 +9,7 @@ Detail-oriented cybersecurity entry-level candidate transitioned from building w
 ## Skills:
 ## Tools
 ## Certifications:
-<a href="https://coursera.org/share/0365a02928744a25b3b41ac753c209fe"><img src="https://img.shields.io/badge/Google-Cybersecurity%20Professional%20Certificate-blue?style=for-the-badge&logo=google&logoColor=white"/></a>
+<a href="https://www.credly.com/badges/84d82ae1-5764-4f59-afef-5ebf85a7405d/public_url"><img src="https://img.shields.io/badge/Google-Cybersecurity%20Professional%20Certificate-blue?style=for-the-badge&logo=google&logoColor=white"/></a>
 
 ## Projects:
 
